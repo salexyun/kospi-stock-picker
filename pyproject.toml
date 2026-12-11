@@ -1,0 +1,18 @@
+[project]
+name = "kospi-stock-picker"
+version = "0.1.0"
+description = "KOSPI stock picker with Korean investor flows (Stock Markets Analytics Zoomcamp project)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "gdown>=6.4.0",
+    "ipykernel>=7.3.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.3",
+    "pandas>=3.0.5",
+    "pyarrow>=25.0.1",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.1",
+    "xgboost>=3.4.1",
+    "yfinance>=1.7.0",
+]

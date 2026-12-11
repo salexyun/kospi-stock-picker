@@ -1,0 +1,15 @@
+{
+  "dt": {
+    "max_depth": 7
+  },
+  "rf": {
+    "max_depth": 16
+  },
+  "lr": {
+    "C": 0.01
+  },
+  "xgb": {
+    "max_depth": 4,
+    "learning_rate": 0.03
+  }
+}
