@@ -87,6 +87,8 @@ Decision rules on the probabilities: `pred_<model>_55` / `_60` (probability ≥ 
 
 The best strategy also has a better worst 1-year return than the ETF (−17% vs −19%) and a median rolling 1-year return of 29% vs 13%. The stop level was chosen by comparing variants on the test period, which slightly flatters it. The plain top 10 involves no such choice and also beats the benchmark. Other variants tested: a 15–30% stop-loss, a KOSPI regime filter (missed the 2025–26 rally) and probability thresholds.
 
+Results vary by a few tenths of a point between platforms (e.g. 17.7% CAGR when trained in Docker on Linux): multithreaded tree training isn't bit-identical across operating systems, and benchmark figures move as fresh market data is downloaded.
+
 The notebook has the full comparison, equity curves, rolling returns, and a breakdown of precision by year, month, volatility regime, company size and ticker.
 
 ## Findings and difficulties
